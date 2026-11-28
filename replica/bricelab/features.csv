@@ -1,0 +1,19 @@
+feature,area,priority,original,clone,notes
+Percentage loader with framed corners and session code,S01,should,yes,yes,Preloader.tsx; capped ~3s
+Bracket mono labels with blinking cursor,type,must,yes,yes,Geist Mono
+Ultralight display headlines,type,must,yes,yes,Outfit 200 replaces licensed PP Supply Sans
+Fixed HUD: scroll rail + pointer XY + live clock with place,S06,should,yes,yes,Hud.tsx desktop only
+HUD section index list with active marker,S06,could,yes,yes,current: single "[ 02 / 05 ] SECTION" readout
+Click-to-copy email block,S05,must,yes,yes,RSVP
+Status dot line (e.g. NOW INVITING DELEGATES),S05,should,yes,yes,
+Label/value meta list,S04,should,yes,yes,use for invitation Date/Time/Venue or footer
+Outlined tag chips,S04,could,yes,yes,
+Leader-line callout labels on media,S03,should,yes,yes,Experience gallery / benefit photo panel
+Framed media with corner ticks + caption + index,S04,should,yes,yes,gallery frames
+Lightweight 3D centrepiece,S03,should,yes,yes,canvas dot globe instead of WebGPU scene
+Outlined CTA with arrow,S03,could,yes,yes,btn-ghost
+Next-item card loop,S04,could,yes,skip,single-page site
+Hold-to-enter gate,S02,could,yes,skip,friction + accessibility for partners on WhatsApp
+WebGPU scenes / models / textures,S03,could,yes,skip,owned work; too heavy
+Their copy / project content / brand names,content,could,yes,skip,not ours
+Licensed PP Supply Sans font,type,could,yes,skip,licence; substituted

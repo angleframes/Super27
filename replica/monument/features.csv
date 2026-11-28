@@ -1,0 +1,19 @@
+feature,area,priority,original,clone,notes
+Angled wedge clip-path section transition,S04-S05,should,yes,yes,replace/augment Experience inset reveal
+Angled scrolling text ribbon with tagline,S06,should,yes,yes,Connect | Collaborate | Create Opportunities
+Full-width colour CTA bands with hover arrow swap,S09,should,yes,yes,RSVP: confirm interest / email directly
+Tone-on-tone giant headline,S07,could,yes,no,Why partner or invitation intro
+Diagonal multi-panel hero with headline colour flip,S02,could,yes,no,only worth it with a real hero photo
+Rotated vertical headline,S06,could,yes,no,
+Fixed left rail with vertical scroll label and progress fill,S12,could,yes,no,current HUD rail is thinner
+Footer with giant wordmark + big email,S10,could,yes,no,
+Percentage loader,S01,could,yes,yes,already built (bricelab pass)
+Numbered list with scroll-active row,S07,could,yes,yes,Why partner
+Slide-out menu,S11,could,yes,yes,mobile menu
+Live clock with place,S12,could,yes,yes,HUD
+Pinned video montage,S03,could,yes,skip,no footage supplied yet
+Partner/network logo row,S04,could,yes,skip,no confirmed partners; would be invented
+Press cards,S08,could,yes,skip,no content; would be invented
+Team list content,S07,could,yes,skip,theirs
+Cookie banner,S13,could,yes,skip,SUPER 27 sets no cookies
+Their brand: logo / palette / contour motif / footage / copy,brand,could,yes,skip,owned

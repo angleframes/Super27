@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>SUPER 27 · An Invitation from Sterling Study Abroad</title>
+    <meta name="description" content="Million Dollar Deal — SUPER 27. An exclusive invitation for international universities and institutional partners. Connect. Collaborate. Create Opportunities." />
+    <meta name="theme-color" content="#0d0d0b" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="SUPER 27 · Million Dollar Deal — Partner Invitation" />
+    <meta property="og:description" content="An exclusive invitation for our institutional partners. Connect. Collaborate. Create Opportunities." />
+    <meta property="og:url" content="https://angleframes.github.io/Super27/" />
+    <meta property="og:image" content="https://angleframes.github.io/Super27/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script>
+      // Hide animated elements before first paint only when motion is allowed.
+      // Safety net: if the app has not started within 4s, show everything.
+      (function () {
+        var d = document.documentElement
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('motion-ok')
+        setTimeout(function () { if (!window.__s27ready) d.classList.remove('motion-ok') }, 4000)
+      })()
+    </script>
+  </head>
+  <body>
+    <noscript><style>.motion-ok [data-reveal] .line-inner,.motion-ok [data-intro]{transform:none!important;opacity:1!important}</style></noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+feature,area,priority,original,clone,notes
+Fixed minimal header with section nav,shell,must,yes,yes,
+Smooth lerped scrolling (desktop only),motion,must,yes,yes,Lenis; off for touch and reduced motion
+Masked line-by-line headline reveals,motion,must,yes,yes,
+Giant display type filling viewport width,type,must,yes,yes,SUPER 27
+Cinematic hero with slow background motion,S01,must,n/a,yes,
+Scroll cue,S01,must,yes,yes,
+Full-width clip-path image reveal,S02,must,n/a,yes,
+Highlight video card + modal with controls,S02,must,yes,yes,reference has a reel button
+Horizontal gallery while scrolling vertically,S02,should,n/a,yes,desktop pinned; mobile stacked
+Pending-asset placeholders,S02,must,n/a,yes,
+Editable media config file,content,must,n/a,yes,src/content/media.ts
+Invitation card reveal,S03,must,n/a,yes,
+Event details TBC with editable fields,S03,must,n/a,yes,
+Numbered editorial benefit index,S04,must,yes,yes,modelled on project index rows
+Sticky image swapping per benefit,S04,should,n/a,yes,
+RSVP form with validation,S05,must,n/a,yes,
+Mailto handoff + copy fallback,S05,must,n/a,yes,
+Endpoint-ready RSVP module,S05,should,n/a,yes,
+Closing animation + footer,S05,must,yes,yes,
+Reduced motion alternative,a11y,must,n/a,yes,
+Mobile layouts without overflow,a11y,must,yes,yes,
+Reference WebGL / sound / cursor toys,motion,could,yes,skip,not appropriate for an institutional invitation
+Reference content and imagery,content,could,yes,skip,not ours
